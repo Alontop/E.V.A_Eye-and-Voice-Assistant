@@ -1,0 +1,44 @@
+Para ejecutar, primero colocar en la terminal
+.\eye_tracker_env\Scripts\Activate.ps1
+luego en la terminal colocar:
+Python ProyectoFinal.py
+
+COMANDOS:
+MOUSE
+"clic izquierdo", "click", "clic", "cic" - Hace clic izquierdo.
+"clic derecho", "click derecho", "clic der" - Hace clic derecho.
+"doble clic", "doble click" - Realiza doble clic.
+"centrar puntero" - Mueve el puntero al centro de la pantalla.
+"subir"	Desplaza la rueda del mouse hacia arriba.
+"bajar"	Desplaza la rueda del mouse hacia abajo.
+
+TECLADO:
+"copiar" - Ctrl + C
+"pegar"	Ctrl + V
+"seleccionar todo texto" - Ctrl + E
+"seleccionar todo código" - Ctrl + A
+"deshacer", "control z", "ctrl z" - Ctrl + Z
+
+SIMBOLOS:
+"símbolo suma", "suma" -> + 
+"símbolo menos", "menos" ->  -
+"símbolo por", "por" -> *
+"paréntesis izquierdo" -> (
+"coma" -> ,
+"punto" -> .
+"punto y coma" -> ;
+"dos puntos" -> :
+"interrogación izquierda" -> ¿
+"interrogación derecha"	-> ?
+"exclamación izquierda" -> ¡
+"exclamación derecha" -> !
+
+ESCRITURA:
+"escribir [texto]" - Escribe directamente lo que diga el usuario. Ejemplo: “escribir hola mundo”.
+"insertar space", "barra espaciadora", "space" - Inserta un espacio.
+"back", "borrar", "retroceso" - Retrocede una letra (Backspace).
+"insertar enter", "enter" - Pulsa Enter.
+"mayúscula" - Activa o desactiva el bloqueo de mayúsculas (Caps Lock).
+
+FINALIZAR EL PROGRAMA:
+"finalizar programa", "cerrar programa" - Cierra completamente el programa.
